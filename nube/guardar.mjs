@@ -4,7 +4,7 @@
 import fs from "node:fs";
 
 const ARCH = "base/estado.json";
-const RUTA = /^(votos\/(mateo|paula|jose|agustina)|estado\/(ruta|temas|decisiones|divisiones|movidas|duraciones|hojas|extras)|pedidos\/[A-Za-z0-9_-]{1,60}|extra\/[A-Za-z0-9_-]{1,60})$/;
+const RUTA = /^(votos\/(mateo|paula|jose|agustina)|estado\/(ruta|temas|decisiones|divisiones|movidas|duraciones|hojas|extras|reservas)|pedidos\/[A-Za-z0-9_-]{1,60}|extra\/[A-Za-z0-9_-]{1,60}|gastos\/[A-Za-z0-9_-]{1,60})$/;
 const esObj = (v) => v !== null && typeof v === "object" && !Array.isArray(v);
 
 function mezclar(dst, src) {
